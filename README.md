@@ -33,5 +33,4 @@ yq -o=json '.' .github/labels.yml |
 
 ## Licence
 
-MIT.
-See `LICENSE`.
+[MIT](https://github.com/mcanouil/template-repository?tab=MIT-1-ov-file#readme).
